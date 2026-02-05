@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relógio do Dia</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="scene" id="scene">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="sun" id="sun" aria-hidden="true"></div>
+      <div class="moon" id="moon" aria-hidden="true"></div>
+      <div class="horizon" aria-hidden="true">
+        <span class="mountain"></span>
+        <span class="mountain"></span>
+      </div>
+      <section class="clock" aria-live="polite">
+        <h1>Relógio do Dia</h1>
+        <p class="time" id="time">00:00:00</p>
+        <p class="label" id="label">Carregando...</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
